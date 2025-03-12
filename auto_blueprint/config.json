@@ -1,0 +1,10 @@
+{
+    "target": "http://kirby-test.jr.local",
+    "endpoint": "api/pages",
+    "page": "blog",
+    "limit": 1,
+    "api_user_needed": true,
+    "api_username": "mail@justinritter.de",
+    "api_password": "-(<I|8$KHqp/X)>ob\\.xk.mx^\\zPFOTZ"
+
+}

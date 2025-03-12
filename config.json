@@ -1,0 +1,206 @@
+{
+    "translator_api": {
+        "target_url": "http://translate.jr.local:5000"
+    },
+    "cms_api": {
+        "target": "https://pure-smart.de",
+        "endpoint": "api/pages",
+        "page": "blog",
+        "limit": 1,
+        "api_user_needed": true,
+        "api_username": "daemonWorker@local.local",
+        "api_password": "cB.QL*q&c#Dyan2!7|\"Yw?R`bJ-a35vGbuoZ!6uMGb#N!UPWKfQbY`cM=AXY+VyeFnRToellpkiExdPYY|YV-KNJ%b9t8O$M5$IffvkrQx'YsjH%W;&Xz\\DvhGgJueXW"   
+    },    
+    "log_level": "Debug",
+    "target_lang": [
+        {
+            "name": "english",
+            "lang_code": "en",
+            "fields": {
+                "check_marker": "translation_enable",
+                "success_marker": "en_translated"
+            }
+        }
+    ],
+    "limit": 3,
+    "rules": [
+        {
+            "wildcard_fields": false,
+            "allowed_fields": ["article_cover", "post_content", "overview", "title", "tags", "meta_description", "meta_title", "og_title", "og_description"],
+            "exceptions": [],
+            "page_name": "blog",
+            "fields": [
+                {
+                    "field_name": "article_cover",
+                    "translate": false
+                },
+                {
+                    "field_name": "title",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "posts_caption",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "pinned_caption",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "no_posts_warning",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "nothing_pinned_warning",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "overview",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "meta_description",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "meta_title",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "og_title",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "og_description",
+                    "translate": "raw"
+                },
+                {
+                    "field_name": "tags",
+                    "translate": "raw"
+                },
+                {
+                    "rule_name": "Post_Content-Gallery_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.caption",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "gallery"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Heading_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.text",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "heading"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Image_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.alt",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "image"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Image_Block_2",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.caption",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "image"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-list_block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.text",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "list"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Quote_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.text",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "quote"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Quote_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.citation",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "quote"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Text_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.text",
+                    "translation_type": "html",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "text"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Video_Block",
+                    "field_name": "post_content",
+                    "translate": "json-array", 
+                    "content_key": "content.caption",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "video"
+                        }
+                    ]
+                },
+                {
+                    "rule_name": "Post_Content-Code_Block",
+                    "field_name": "post_content",
+                    "translate": false, 
+                    "content_key": "content.code",
+                    "filter": [
+                        {
+                            "key": "type",
+                            "value": "code"
+                        }
+                    ]
+                }
+            ]
+
+        }
+    ]
+}
